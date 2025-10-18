@@ -1,0 +1,24 @@
+# Core ML/DL frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Hugging Face ecosystem
+transformers>=4.35.0
+datasets>=2.14.0
+accelerate>=0.24.0
+bitsandbytes>=0.41.0
+
+# Retrieval and embeddings
+sentence-transformers>=2.2.0
+faiss-gpu>=1.7.2  # Use faiss-cpu if no GPU available
+
+# NLP and data processing
+numpy>=1.24.0
+pandas>=2.0.0
+regex>=2023.0.0
+
+# Utilities
+tqdm>=4.65.0
+tabulate>=0.9.0  # For DataFrame markdown output
+
